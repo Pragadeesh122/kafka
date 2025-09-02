@@ -1,0 +1,27 @@
+{
+  "name": "kafka",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "@types/papaparse": "^5.3.16",
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "dev": "tsc -b && node dist/index.js",
+    "kafka-producer": "tsc -b && node dist/kafka-producer.js",
+    "kafka-consumer": "tsc -b && node dist/kafka-consumer.js",
+    "api-test": "tsc -b && node dist/test.js",
+    "csv": "tsc -b && node dist/csv_reader.js",
+    "serve": "tsc -b && node dist/serve_api.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.2.0",
+    "express": "^5.1.0",
+    "kafkajs": "^2.2.4",
+    "papaparse": "^5.5.3"
+  }
+}
